@@ -7,7 +7,7 @@
 - [ ] Just Perfection
 - [ ] AppIndicator and KStatusNotifierItem Support
 - [ ] Tray Drawer
-- [ ] Clipboard History
+- [ ] Clipboard Indicator
 - [ ] Weather O'Clock
 - [ ] Medialine
 - [ ] Hide Cursor
