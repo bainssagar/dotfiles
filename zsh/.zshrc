@@ -16,6 +16,7 @@ alias ls="eza --color=always --long --icons=always --no-time --group-directories
 alias cat="bat"
 alias matrix="unimatrix -s 97 -a"
 alias install-packages="bash ~/dotfiles/scripts/install-packages.sh"
+alias oc="opencode"
 
 #defaults
 export EDITOR="nvim"
