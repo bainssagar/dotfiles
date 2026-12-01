@@ -5,8 +5,7 @@
 - [ ] Blur My Shell
 - [ ] Dash to Dock
 - [ ] Just Perfection
-- [ ] AppIndicator and KStatusNotifierItem Support
-- [ ] Tray Drawer
+- [ ] Better Tray Icons
 - [ ] Clipboard Indicator
 - [ ] Weather O'Clock
 - [ ] Medialine
