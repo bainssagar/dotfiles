@@ -23,4 +23,4 @@ format = "[$duration]($style) "
 
 [character]
 success_symbol = "[❯](bold blue)"
-error_symbol = "[❯](bold blue)"
+error_symbol = "[❯](bold red)"
