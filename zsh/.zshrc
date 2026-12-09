@@ -17,6 +17,7 @@ alias cat="bat"
 alias matrix="unimatrix -s 97 -a"
 alias install-packages="bash ~/dotfiles/scripts/install-packages.sh"
 alias oc="opencode"
+alias tetris="vitetris"
 
 #defaults
 export EDITOR="nvim"
